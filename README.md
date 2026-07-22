@@ -57,6 +57,31 @@ python scripts/plot.py
 
 Graficos gerados em reports/.
 
+## Avaliacao de desempenho, recursos e custo
+
+O benchmark gera `data/results.json` com:
+
+- latencia detalhada por operacao: media, minimo, maximo, desvio padrao, p50, p75, p90, p95 e p99;
+- throughput e taxa de erro por operacao;
+- consumo de CPU, memoria RSS/heap e atraso do event loop durante a execucao;
+- estatisticas de armazenamento da collection e indices;
+- indicadores de eficiencia, como throughput geral, latencia media ponderada e operacoes por MB;
+- estimativa de custo operacional por execucao e custo mensal projetado.
+
+Variaveis opcionais para calibrar custo e carga:
+
+```bash
+BENCH_INSERTS=1000
+BENCH_READS=1000
+BENCH_UPDATES=500
+BENCH_DELETES=500
+BENCH_CONCURRENCY=50
+BENCH_MONTHLY_EXECUTIONS=720
+BENCH_COMPUTE_COST_HOUR_USD=0.05
+BENCH_STORAGE_COST_GB_MONTH_USD=0.10
+BENCH_OPERATION_COST_MILLION_USD=0.20
+```
+
 ## Checklist de vulnerabilidade (MongoDB)
 
 - Use TLS no cluster e rotacione senhas.

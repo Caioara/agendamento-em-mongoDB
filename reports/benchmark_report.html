@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Relatorio de Benchmark MongoDB</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; color: #222; }
+    h1, h2 { color: #1b1b1b; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 24px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    th { background: #f2f2f2; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 18px; }
+    img { width: 100%; border: 1px solid #eee; }
+    .metric { background: #f8f9fa; padding: 12px; border-left: 4px solid #2a9d8f; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Relatorio de Benchmark MongoDB</h1>
+  <p><strong>Gerado em:</strong> 2026-07-22T17:52:58.661Z</p>
+  <h2>Resumo executivo</h2>
+  <div class="metric">Operacoes totais: 4.100</div>
+  <div class="metric">Throughput geral: 1.784,84 ops/s</div>
+  <div class="metric">Latencia media ponderada: 27,39 ms</div>
+  <div class="metric">CPU media amostrada: 163,03%</div>
+  <div class="metric">RSS pico: 121,36 MB</div>
+  <div class="metric">Custo mensal estimado: US$ 0,613410</div>
+
+  <h2>Performance por operacao</h2>
+  <table>
+    <tr><th>Operacao</th><th>Qtd.</th><th>Throughput</th><th>Media</th><th>p95</th><th>p99</th><th>Erros</th></tr>
+    <tr><td>Insert</td><td>1000</td><td>1.588,12 ops/s</td><td>30,82 ms</td><td>44,95 ms</td><td>83,09 ms</td><td>0</td></tr><tr><td>Read por codigo</td><td>1000</td><td>1.578,63 ops/s</td><td>31,08 ms</td><td>45,09 ms</td><td>109,13 ms</td><td>0</td></tr><tr><td>Read paginado</td><td>1000</td><td>1.615,39 ops/s</td><td>30,55 ms</td><td>40,63 ms</td><td>53,02 ms</td><td>0</td></tr><tr><td>Update</td><td>500</td><td>2.796,82 ops/s</td><td>17,18 ms</td><td>21,39 ms</td><td>26,84 ms</td><td>0</td></tr><tr><td>Aggregate</td><td>100</td><td>1.517,74 ops/s</td><td>29,12 ms</td><td>58,06 ms</td><td>58,64 ms</td><td>0</td></tr><tr><td>Delete</td><td>500</td><td>2.936,28 ops/s</td><td>16,68 ms</td><td>21,44 ms</td><td>30,71 ms</td><td>0</td></tr>
+  </table>
+
+  <h2>Graficos</h2>
+  <div class="grid">
+    <img src="throughput.png" alt="Throughput">
+    <img src="latency.png" alt="Latencia p95">
+    <img src="latency_percentiles.png" alt="Percentis de latencia">
+    <img src="resources.png" alt="Recursos">
+    <img src="resource_timeline.png" alt="Linha temporal de recursos">
+    <img src="storage.png" alt="Armazenamento">
+    <img src="efficiency.png" alt="Eficiencia">
+    <img src="cost.png" alt="Custo">
+    <img src="security.png" alt="Seguranca">
+  </div>
+</body>
+</html>
